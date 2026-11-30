@@ -1,9 +1,10 @@
 [
   {
     "from": "outputs/交换区读取完成报告.md",
-    "to": "docs/reports/交换区读取完成报告.md",
+    "to": "docs/reports/20261026-交换区读取完成报告.md",
+    "note": "2026-11-30 文档整理：改日期前缀命名，修正内部相对路径（交换区导出、验证证据、只读浏览器、阶段报告）。正文结论未改。",
     "sha256": {
-      ".": "bfc2fba25aeeb26bb1e03915dc6deed7152d18bc97dfd2df7b1f0b49252119d6"
+      ".": "a9a915149700a5997c3239aa46b9592b872c5c3c953a507c3f7110863649d3ab"
     }
   },
   {
@@ -15,37 +16,66 @@
   },
   {
     "from": "outputs/阶段2_静态分析报告.md",
-    "to": "docs/reports/阶段2_静态分析报告.md",
+    "to": "docs/history/stages/阶段2_静态分析报告.md",
+    "note": "2026-11-30 文档整理：阶段报告归入 history/stages/，顶部加一行指针说明，正文逐字保留。",
     "sha256": {
-      ".": "704c11debaf82d51cd663a716e5f3f166f0c71dae8a27f31d41873029efbfd96"
+      ".": "cf98f2e7afdaff66aca3435bfa5058ddb1b14df15c17b0d7d639785781ac9240"
     }
   },
   {
     "from": "outputs/阶段3_驱动与挂载依赖.md",
-    "to": "docs/reports/阶段3_驱动与挂载依赖.md",
+    "to": "docs/history/stages/阶段3_驱动与挂载依赖.md",
+    "note": "2026-11-30 文档整理：同上。",
     "sha256": {
-      ".": "d256c7a9924aa019534ef4b30debe440251491df80358bfceae2be096af599ea"
+      ".": "e72b34789004f08ce1a9e3dc2add88ddb2965adb28454871852205715e48d37c"
     }
   },
   {
     "from": "outputs/阶段4_登录调用链与设备权限.md",
-    "to": "docs/reports/阶段4_登录调用链与设备权限.md",
+    "to": "docs/history/stages/阶段4_登录调用链与设备权限.md",
+    "note": "2026-11-30 文档整理：同上。",
     "sha256": {
-      ".": "f9dc89404d6dc153d640528e85eeb2691f07d777ca2b6032128a20c343ff3e0b"
+      ".": "85ce5f1a4217159aafacef54b4dcbda4138bb42682e681b1e3bef30ed8f736b2"
     }
   },
   {
     "from": "outputs/阶段5_算法移植验证.md",
-    "to": "docs/reports/阶段5_算法移植验证.md",
+    "to": "docs/history/stages/阶段5_算法移植验证.md",
+    "note": "2026-11-30 文档整理：同上。原文中的旧机器绝对路径保持原样，现行等效命令见逆向分析纪要第七节。",
     "sha256": {
-      ".": "f6ccc646c90eb4f3d60137f3bc234eb656203f810ef936c60f795bbbb324e8dc"
+      ".": "e9c68663885975614668f92abdc9de5ec4897bebf750508d31097fc3a9bcacb2"
     }
   },
   {
     "from": "outputs/阶段6_真实设备只读验证.md",
-    "to": "docs/reports/阶段6_真实设备只读验证.md",
+    "to": "docs/history/stages/阶段6_真实设备只读验证.md",
+    "note": "2026-11-30 文档整理：同上。",
     "sha256": {
-      ".": "8d1167de3876ae23b139440b550d571586398af66b74fa5d7ab27bdf80bc4927"
+      ".": "eb7e0d5b1d913955891cc8bcc4b58decddd31bba28ee39fa8070dc8a882491fa"
+    }
+  },
+  {
+    "from": "outputs/验证证据/U盘客户端修复完成报告-20261027.md",
+    "to": "docs/reports/20261027-U盘客户端修复与回归.md",
+    "note": "2026-11-30 文档整理：从证据目录移入 reports/，改日期前缀命名；证据引用改为指向 outputs/验证证据/。",
+    "sha256": {
+      ".": "9785002313e17f163601bfcb53f319175cfbfe0071f06f9b13ac090db58d995d"
+    }
+  },
+  {
+    "from": "outputs/验证证据/U盘速度与Bug检查报告-20261027.md",
+    "to": "docs/reports/20261027-U盘速度与功能复测.md",
+    "note": "2026-11-30 文档整理：同上。标题改为「速度与功能复测」，与内容（速度数据 + 功能验证 + 问题清单）对齐。",
+    "sha256": {
+      ".": "69f972af1ef11a42b82266d280387367f53f82dfa1b966aba71e19545dca866f"
+    }
+  },
+  {
+    "from": "outputs/验证证据/20261115-启动区入口部署与真盘复挂.md",
+    "to": "docs/reports/20261115-启动区入口部署与真盘复挂.md",
+    "note": "2026-11-30 文档整理：从证据目录移入 reports/。",
+    "sha256": {
+      ".": "bbe804b644589eb8cd359c1526f0a4a00116bf7274c02eb95249cfc87c20191e"
     }
   },
   {

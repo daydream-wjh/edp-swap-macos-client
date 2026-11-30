@@ -61,3 +61,6 @@ archive/backups/修复备份-20261027/U盘原版-edp-mount
 build/
 *.o
 *.dSYM/
+
+# 本机会话与助手工作记录（含本机路径，与仓库内容无关）
+.workbuddy/
