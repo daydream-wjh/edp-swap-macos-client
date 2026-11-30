@@ -73,9 +73,9 @@
   {
     "from": "outputs/验证证据/20261115-启动区入口部署与真盘复挂.md",
     "to": "docs/reports/20261115-启动区入口部署与真盘复挂.md",
-    "note": "2026-11-30 文档整理：从证据目录移入 reports/。",
+    "note": "2026-11-30 文档整理：从证据目录移入 reports/；SM4-CTR 更正为 SM4-ECB（依 edp.swift 的 sm4Crypt，按 16 字节分组独立处理，无计数器）。",
     "sha256": {
-      ".": "bbe804b644589eb8cd359c1526f0a4a00116bf7274c02eb95249cfc87c20191e"
+      ".": "ef9e6a13c832a9338b040812cf46c7d242974894dd2ae2dde856058b72e06eb6"
     }
   },
   {
