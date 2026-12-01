@@ -1,7 +1,7 @@
-SGCC 内网 U 盘（EDP 加密盘）· macOS 交换区挂载
+内网配发的 U 盘（EDP 加密盘）· macOS 交换区挂载
 ============================================
 
-适用：SGCC 内网配发的 EAGET EDP 加密 U 盘（Windows 上装 EdpEDisk 客户端的那款）。
+适用：单位内网配发的 EAGET EDP 加密 U 盘（Windows 上装 EdpEDisk 客户端的那款）。
 Mac 上只能用本工具打开它的「交换区」；保密区不碰。
 
 首次使用（只做一次）
