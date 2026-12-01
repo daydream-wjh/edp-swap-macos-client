@@ -3,7 +3,7 @@
 
 版本：2026-10-26
 适用平台：macOS 13+（Apple 芯片 / Intel 通用二进制）
-装置：EAGET EDP 加密 U 盘（VID 0x0DD8 / PID 0x2005，单位定制版）
+装置：EAGET EDP 加密 U 盘（VID 0x0DD8 / PID 0x2005，SGCC 定制版）
 
 ---
 
