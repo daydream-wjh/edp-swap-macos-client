@@ -24,3 +24,6 @@
 # 生成物不计入语言统计
 docs/整理迁移清单.json  linguist-generated
 docs/排除文件清单.json  linguist-generated
+
+# 访客统计图表与历史由 scripts/update_visitor_stats.py 维护，不计入语言统计
+docs/assets/visitor-stats/* linguist-generated

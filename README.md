@@ -1,6 +1,6 @@
 # 在 macOS 上使用 SGCC 内网 U 盘
 
-[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.edp-swap-macos-client&left_text=Visitors&logo=github)](https://github.com/daydream-wjh/edp-swap-macos-client)
+[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.edp-swap-macos-client&left_text=Visitors&logo=github)](#访客统计)
 
 SGCC 内网配发的 **EAGET EDP 加密 U 盘**，出厂只支持 Windows：插到 Windows 上由厂商的内核过滤驱动把加密块设备翻译成普通盘符，插到 Mac 上就只剩一个 10.5 MB 的只读「启动区」，**56.6 GB 的交换区完全看不见**。
 
@@ -150,6 +150,17 @@ work/analysis-env/bin/pip install -r "outputs/交换区只读浏览器/requireme
 | 保密区 | 全程未访问 | 各阶段报告 |
 
 报告与日志记录的是**当时**的验证结果；仓库整理没有重新执行真盘读写、安装、挂载或部署。历史性能数字与现行说明冲突时，以源码和对应日期的证据为准。
+
+## 访客统计
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/visitor-stats/visitor-trend-dark.svg">
+  <img alt="访客趋势折线图：GitHub 官方流量统计的每日页面浏览量与独立访客数" src="docs/assets/visitor-stats/visitor-trend-light.svg" width="860">
+</picture>
+
+折线图数据来自 GitHub 官方 Traffic API：蓝线是每日页面浏览量（PV），橙线是每日独立访客数（UV，按日去重）。GitHub 只保留最近 14 天明细，[GitHub Actions 工作流](.github/workflows/visitor-stats.yml)每天把最新数据合并进[仓库内历史记录](docs/assets/visitor-stats/history.json)，再绘制成最近 30 天的趋势图（不足 30 天时展示已有全部天数）。
+
+顶部访客徽章由第三方按图片加载次数计数，与这里的 GitHub 官方流量口径不同，两者数值会有差异；徽章与图表都只与仓库页面有关，客户端程序本身不发起任何统计请求。
 
 ## 许可
 
