@@ -1,5 +1,7 @@
 # 在 macOS 上使用 SGCC 内网 U 盘
 
+[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.edp-swap-macos-client&left_text=Visitors&logo=github)](https://github.com/daydream-wjh/edp-swap-macos-client)
+
 SGCC 内网配发的 **EAGET EDP 加密 U 盘**，出厂只支持 Windows：插到 Windows 上由厂商的内核过滤驱动把加密块设备翻译成普通盘符，插到 Mac 上就只剩一个 10.5 MB 的只读「启动区」，**56.6 GB 的交换区完全看不见**。
 
 本项目让这块盘在 macOS 上能用：用户态解密交换区 → 挂载成 `/Volumes/交换区` → 编辑后加密写回 → 逐扇区回读校验。
@@ -154,3 +156,5 @@ work/analysis-env/bin/pip install -r "outputs/交换区只读浏览器/requireme
 仓库公开，但未声明开源许可（没有 `LICENSE` 即默认保留所有权利）。
 厂商二进制、真实设备数据与业务文档不随本仓库分发，也不在许可范围内。
 真实业务文件名在公开前已替换为 `样本-文件-NN`，处理范围见 [发布范围与敏感数据](docs/发布范围与敏感数据.md)。
+
+> 说明：标题下的访客徽章由第三方免费服务 [visitor-badge](https://github.com/hehuapei/visitor-badge) 按图片加载次数统计，仅用于展示本仓库页面的访问热度，与客户端程序无关。
